@@ -1,5 +1,5 @@
 // PriceProof UI — render, search, filters, shortlist, ledger view.
-// Deals arrive from data.js (via app.js); nothing is fetched from the network.
+// Deals arrive from z-data.js (via app.js); nothing is fetched from the network.
 // The deal modal lives in modal.js and loads only when a deal is opened.
 export function boot(DEALS, META, STORES) {
 const $ = (s) => document.querySelector(s);
